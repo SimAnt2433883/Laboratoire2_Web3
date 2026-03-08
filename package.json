@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@types/jquery": "^3.5.33",
+    "cypress": "^15.10.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/jqueryui": "^1.12.24",
+    "bootstrap": "^5.3.8"
+  }
+}
